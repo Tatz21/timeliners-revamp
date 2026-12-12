@@ -129,7 +129,7 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-white/45 sm:flex-row">
           <p>© 2026 Timeliners Kolkata. All rights reserved.</p>
-          <div className="flex flex-wrap items-center gap-5">
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
             <Link href="/privacy" className="hover:text-white transition-colors">
               Privacy Policy
             </Link>
@@ -139,6 +139,15 @@ export function Footer() {
             <Link href="/cookies" className="hover:text-white transition-colors">
               Cookie Policy
             </Link>
+            <a href="/sitemap.xml" className="hover:text-white transition-colors">
+              Sitemap XML
+            </a>
+            <a href="/robots.txt" className="hover:text-white transition-colors">
+              Robots TXT
+            </a>
+            <a href="/llms.txt" className="hover:text-white transition-colors">
+              LLMs TXT
+            </a>
           </div>
           <p className="font-mono tracking-wider">BAGUIATI, KOLKATA • 24FPS</p>
         </div>
