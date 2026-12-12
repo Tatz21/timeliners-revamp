@@ -1,0 +1,54 @@
+# Timeliners Kolkata
+
+> Independent video editing and post-production studio in Baguiati, Kolkata, West Bengal, India. Specializing in cinematic wedding films (Bengali and Non-Bengali with priority delivery), event coverage, viral Instagram Reels and YouTube Shorts, corporate videos, commercial ads, and narrative films.
+
+## Site Pages
+
+- [Home](https://thetimelinerskolkata.com/): Studio overview, services showcase, 4-step editing process, why studios and couples choose us, and FAQs.
+- [About](https://thetimelinerskolkata.com/about): Studio story, post-production philosophy, client types, and technical pipeline specs.
+- [Pricing & Packages](https://thetimelinerskolkata.com/pricing): Transparent INR editing rates for Weddings, Reels Editing, Corporate, and Commercial projects with instant WhatsApp booking.
+- [Portfolio](https://thetimelinerskolkata.com/portfolio): Reserved showcase page (currently blank).
+- [Contact](https://thetimelinerskolkata.com/contact): WhatsApp, phone, email, Baguiati studio address, working hours, footage transfer options, and project brief form.
+- [Privacy Policy](https://thetimelinerskolkata.com/privacy): Client data and raw footage confidentiality policy.
+- [Terms of Service](https://thetimelinerskolkata.com/terms): Scope, deliverables, revision rounds, and ownership terms.
+- [Cookie Policy](https://thetimelinerskolkata.com/cookies): Essential storage and optional analytics disclosure.
+
+## Services
+
+- **Weddings**: Cinematic wedding films that capture every emotion, from intimate ceremonies to grand celebrations. Bengali and Non-Bengali packages with priority delivery.
+- **Events**: Professional coverage and editing for corporate events, birthdays, anniversaries, and special occasions.
+- **Reels**: Viral-worthy vertical 9:16 content for Instagram, YouTube Shorts, and social media platforms.
+- **Films**: Narrative short films, documentaries, and brand storytelling with color grading and sound design.
+
+## Pricing Summary (INR)
+
+### Wedding Packages (Priority Delivery)
+- Bengali Wedding: Full Video Only ₹4,500 | Trailer Only ₹2,500 | Full Video + Trailer ₹6,500 | Full Video + Trailer + Highlight ₹8,000 | 4 Reels (Haldi, Wedding, Sangeet, Reception) ₹3,000
+- Non-Bengali Wedding: Full Video Only ₹8,000 | Trailer Only ₹4,500 | Full Video + Trailer ₹10,000 | Full Video + Trailer + Highlight ₹12,000 | 4 Reels (Haldi, Wedding, Sangeet, Reception) ₹4,000
+
+### Reels Editing
+- 1 Minute Reel: ₹1,200
+- 2 Minute Reel: ₹2,000
+
+### Corporate
+- Event Full Video + 2 Reels: ₹6,000
+- Only Reels (10): ₹5,000
+
+### Commercial
+- Reels Upto 1 Min: ₹1,500
+- Reels Upto 2 Min: ₹2,500
+- Full Video: ₹4,000
+
+## Contact & Studio Details
+
+- **WhatsApp (Fastest)**: https://wa.me/919330346178
+- **Phone**: +91 93303 46178 (Mon-Sat, 10 AM - 8 PM)
+- **Email**: thetimelinerskolkata@gmail.com | business@thetimelinerskolkata.com
+- **Address**: Ganapati Garden, Hatiara Rd, Nabapally, Zarda Bagan, Jyangra, Baguiati, Kolkata, West Bengal - 700159 (By appointment only)
+- **Working Hours**: Monday - Friday 10:00 AM - 8:00 PM | Saturday 10:00 AM - 6:00 PM | Sunday By Appointment Only
+
+## Machine-Readable Resources
+
+- [Sitemap XML](https://thetimelinerskolkata.com/sitemap.xml)
+- [Robots TXT](https://thetimelinerskolkata.com/robots.txt)
+- [LLMs TXT](https://thetimelinerskolkata.com/llms.txt)
